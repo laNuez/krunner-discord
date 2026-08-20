@@ -1,0 +1,41 @@
+{
+    "servers": [
+        {
+            "alias": ["server"],
+            "id": "server_id",
+            "default": "channel_id",
+            "channels": [
+                {
+                    "alias": ["#general", "general"],
+                    "id": "channel_id"
+                },
+                {
+                    "alias": ["#kpop", "kpop"],
+                    "id": "channel_id"
+                }
+            ]
+        }
+    ],
+    "dms": [
+        {
+            "alias": ["minnie", "yeppi"],
+            "id": "dm_id"
+        },
+        {
+            "alias": ["miyeon", "princess"],
+            "id": "dm_id"
+        },
+        {
+            "alias": ["soyeon"],
+            "id": "dm_id"
+        },
+        {
+            "alias": ["yuqi"],
+            "id": "dm_id"
+        },
+        {
+            "alias": ["shuhua", "boss baby"],
+            "id": "dm_id"
+        }
+    ]
+}

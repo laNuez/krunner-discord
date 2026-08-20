@@ -11,8 +11,8 @@ services_dir="$prefix/dbus-1/services/"
 mkdir -p $krunner_dbusdir
 mkdir -p $services_dir
 
-cp %{APPNAMELC}.desktop $krunner_dbusdir
-printf "[D-BUS Service]\nName=org.kde.%{APPNAMELC}\nExec=\"$PWD/main.py\"" > $services_dir/org.kde.%{APPNAMELC}.service
+cp kord.desktop $krunner_dbusdir
+printf "[D-BUS Service]\nName=org.kde.kord\nExec=\"$PWD/main.py\"" > $services_dir/org.kde.kord.service
 
 kquitapp6 krunner
 

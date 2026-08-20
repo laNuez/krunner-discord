@@ -5,11 +5,13 @@ This plugin provides a simple template for a KRunner plugin using dbus.
 The install script copies the KRunner config file and a D-Bus activation service file to their appropriate locations.
 This way the Python script gets executed when KRunner requests matches and it does not need to be autostarted.
 
+Make sure to install `python-dbus` and mv config.json.example to `~/.config/krunner-discord/config.json`
+
 ```bash
 mkdir -p ~/.local/share/krunner/dbusplugins/
 cp kord.desktop ~/.local/share/krunner/dbusplugins/
 kquitapp6 krunner
-python3 kord.py
+python3 main.py
 ```
 
 After that you should see your runner when typing `hello` in KRunner.
