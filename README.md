@@ -17,3 +17,6 @@ python3 main.py
 
 ## Installation
 Run `install.sh`
+
+## Recommendations
+Use the [Auto Active](https://store.kde.org/p/2313455) KWin script or similar to automatically bring the Discord window to the foreground when activated.
