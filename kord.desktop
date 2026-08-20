@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=kord
+Comment=kord Runner written in Python
+Type=Service
+Icon=planetkde
+X-KDE-PluginInfo-Author=laNuez
+X-KDE-PluginInfo-Email=
+X-KDE-PluginInfo-Name=kord
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=LGPL
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=DBus
+X-Plasma-DBusRunner-Service=org.kde.kord
